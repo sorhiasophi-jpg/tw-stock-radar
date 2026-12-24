@@ -1,280 +1,44 @@
 {
-  "generatedAt": "2026-12-23 08:47（T86法人基準日: 20261222）",
+  "generatedAt": "2026-12-24 08:45（T86法人基準日: 20261223）",
   "isSample": false,
   "stocks": [
-    {
-      "code": "2451",
-      "name": "創見",
-      "sector": "24",
-      "price": 287.5,
-      "changePct": 2.5,
-      "avgVol5d": 8794,
-      "pe": 4.11,
-      "pb": 2.73,
-      "yieldPct": 4.1,
-      "shortRatio": 23.22,
-      "revYoY": 93.36,
-      "instDays": 7,
-      "instNetLots": 3180,
-      "trustLots": 5158,
-      "ma5": 266.7,
-      "ma10": 244.3,
-      "ma20": 241.5,
-      "entryZone": "242.7 - 286.1",
-      "stopLoss": 234.3,
-      "takeProfit": 322.0,
-      "isRedCandle": true,
-      "shortScore": 95,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 7 日（買賣超 +3,180 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 287.5 vs 月線 241.5（漲跌 +2.50%）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "最新月營收年增率 +93.4%",
-          "pts": "+20",
-          "max": 20,
-          "pct": 100
-        },
-        {
-          "label": "24 同族群轉強 10 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 23.2%（籌碼安定度）",
-          "pts": "+10",
-          "max": 15,
-          "pct": 66
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "2376",
-      "name": "技嘉",
-      "sector": "25",
-      "price": 246.0,
-      "changePct": 3.36,
-      "avgVol5d": 15772,
-      "pe": 7.04,
-      "pb": 2.23,
-      "yieldPct": 4.88,
-      "shortRatio": 7.73,
-      "revYoY": 104.86,
-      "instDays": 8,
-      "instNetLots": 2282,
-      "trustLots": 4650,
-      "ma5": 236.5,
-      "ma10": 230.3,
-      "ma20": 237.14,
-      "entryZone": "238.3 - 244.8",
-      "stopLoss": 230.0,
-      "takeProfit": 275.5,
-      "isRedCandle": true,
-      "shortScore": 90,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 8 日（買賣超 +2,282 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 246.0 vs 月線 237.14（漲跌 +3.36%）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "最新月營收年增率 +104.9%",
-          "pts": "+20",
-          "max": 20,
-          "pct": 100
-        },
-        {
-          "label": "25 同族群轉強 5 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 7.7%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "3706",
-      "name": "神達",
-      "sector": "25",
-      "price": 72.3,
-      "changePct": 3.73,
-      "avgVol5d": 19699,
-      "pe": 14.18,
-      "pb": 1.34,
-      "yieldPct": 5.53,
-      "shortRatio": 7.63,
-      "revYoY": 119.12,
-      "instDays": 11,
-      "instNetLots": 6534,
-      "trustLots": 14869,
-      "ma5": 66.42,
-      "ma10": 63.49,
-      "ma20": 62.34,
-      "entryZone": "62.6 - 71.9",
-      "stopLoss": 60.5,
-      "takeProfit": 81.0,
-      "isRedCandle": true,
-      "shortScore": 90,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 11 日（買賣超 +6,534 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 72.3 vs 月線 62.34（漲跌 +3.73%）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "最新月營收年增率 +119.1%",
-          "pts": "+20",
-          "max": 20,
-          "pct": 100
-        },
-        {
-          "label": "25 同族群轉強 5 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 7.6%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "3036",
-      "name": "文曄",
-      "sector": "29",
-      "price": 191.5,
-      "changePct": 1.59,
-      "avgVol5d": 26441,
-      "pe": 8.25,
-      "pb": 1.73,
-      "yieldPct": 4.07,
-      "shortRatio": 15.09,
-      "revYoY": 101.4,
-      "instDays": 1,
-      "instNetLots": 3368,
-      "trustLots": 8840,
-      "ma5": 187.5,
-      "ma10": 175.7,
-      "ma20": 173.21,
-      "entryZone": "174.1 - 190.5",
-      "stopLoss": 168.0,
-      "takeProfit": 214.5,
-      "isRedCandle": true,
-      "shortScore": 85,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 1 日（買賣超 +3,368 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 191.5 vs 月線 173.21（漲跌 +1.59%）",
-          "pts": "+15",
-          "max": 25,
-          "pct": 60
-        },
-        {
-          "label": "最新月營收年增率 +101.4%",
-          "pts": "+20",
-          "max": 20,
-          "pct": 100
-        },
-        {
-          "label": "29 同族群轉強 3 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 15.1%（籌碼安定度）",
-          "pts": "+10",
-          "max": 15,
-          "pct": 66
-        }
-      ],
-      "news": []
-    },
     {
       "code": "3702",
       "name": "大聯大",
       "sector": "29",
-      "price": 85.7,
-      "changePct": -0.46,
-      "avgVol5d": 32682,
-      "pe": 5.48,
-      "pb": 1.38,
-      "yieldPct": 4.25,
-      "shortRatio": 12.0,
+      "price": 87.5,
+      "changePct": 2.1,
+      "avgVol5d": 32789,
+      "pe": 5.59,
+      "pb": 1.41,
+      "yieldPct": 4.16,
+      "shortRatio": 21.86,
       "revYoY": 86.97,
-      "instDays": 0,
-      "instNetLots": -305,
-      "trustLots": 15943,
-      "ma5": 84.98,
-      "ma10": 82.28,
-      "ma20": 81.49,
-      "entryZone": "81.9 - 85.3",
-      "stopLoss": 79.0,
-      "takeProfit": 96.0,
-      "isRedCandle": false,
-      "shortScore": 85,
+      "instDays": 1,
+      "instNetLots": 5861,
+      "trustLots": 20624,
+      "ma5": 85.84,
+      "ma10": 83.21,
+      "ma20": 81.89,
+      "entryZone": "82.3 - 87.1",
+      "stopLoss": 79.4,
+      "takeProfit": 98.0,
+      "isRedCandle": true,
+      "shortScore": 89,
       "longScore": 100,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 0 日（買賣超 -305 張）",
+          "label": "法人連買 1 日（買賣超 +5,861 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 85.7 vs 月線 81.49（漲跌 -0.46%）",
-          "pts": "+15",
+          "label": "收盤 87.5 vs 月線 81.89（漲跌 +2.10%）",
+          "pts": "+25",
           "max": 25,
-          "pct": 60
+          "pct": 100
         },
         {
           "label": "最新月營收年增率 +87.0%",
@@ -283,13 +47,13 @@
           "pct": 100
         },
         {
-          "label": "29 同族群轉強 3 檔",
-          "pts": "+15",
+          "label": "29 同族群轉強 2 檔",
+          "pts": "+9",
           "max": 15,
-          "pct": 100
+          "pct": 60
         },
         {
-          "label": "券資比 12.0%（籌碼安定度）",
+          "label": "券資比 21.9%（籌碼安定度）",
           "pts": "+10",
           "max": 15,
           "pct": 66
@@ -298,39 +62,334 @@
       "news": []
     },
     {
-      "code": "2353",
-      "name": "宏碁",
-      "sector": "25",
-      "price": 28.85,
-      "changePct": -0.52,
-      "avgVol5d": 10057,
-      "pe": 14.28,
-      "pb": 1.08,
-      "yieldPct": 4.51,
-      "shortRatio": 3.9,
-      "revYoY": 24.25,
-      "instDays": 3,
-      "instNetLots": 752,
-      "trustLots": -802,
-      "ma5": 28.51,
-      "ma10": 28.02,
-      "ma20": 28.11,
-      "entryZone": "28.2 - 28.7",
-      "stopLoss": 27.3,
-      "takeProfit": 32.3,
+      "code": "3036",
+      "name": "文曄",
+      "sector": "29",
+      "price": 198.0,
+      "changePct": 3.39,
+      "avgVol5d": 27439,
+      "pe": 8.53,
+      "pb": 1.79,
+      "yieldPct": 3.94,
+      "shortRatio": 17.01,
+      "revYoY": 101.4,
+      "instDays": 2,
+      "instNetLots": 4057,
+      "trustLots": 10864,
+      "ma5": 191.6,
+      "ma10": 179.5,
+      "ma20": 174.87,
+      "entryZone": "175.7 - 197.0",
+      "stopLoss": 169.6,
+      "takeProfit": 221.8,
       "isRedCandle": true,
-      "shortScore": 80,
-      "longScore": 100,
+      "shortScore": 89,
+      "longScore": 90,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 3 日（買賣超 +752 張）",
+          "label": "法人連買 2 日（買賣超 +4,057 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 28.85 vs 月線 28.11（漲跌 -0.52%）",
+          "label": "收盤 198.0 vs 月線 174.87（漲跌 +3.39%）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "最新月營收年增率 +101.4%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "29 同族群轉強 2 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 17.0%（籌碼安定度）",
+          "pts": "+10",
+          "max": 15,
+          "pct": 66
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "3596",
+      "name": "智易",
+      "sector": "27",
+      "price": 208.0,
+      "changePct": 9.76,
+      "avgVol5d": 10472,
+      "pe": 15.95,
+      "pb": 2.66,
+      "yieldPct": 4.33,
+      "shortRatio": 12.36,
+      "revYoY": 8.66,
+      "instDays": 6,
+      "instNetLots": 5230,
+      "trustLots": 3073,
+      "ma5": 176.0,
+      "ma10": 159.6,
+      "ma20": 152.17,
+      "entryZone": "152.9 - 207.0",
+      "stopLoss": 147.6,
+      "takeProfit": 233.0,
+      "isRedCandle": true,
+      "shortScore": 89,
+      "longScore": 90,
+      "tag": "BOTH",
+      "breakdown": [
+        {
+          "label": "法人連買 6 日（買賣超 +5,230 張）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "收盤 208.0 vs 月線 152.17（漲跌 +9.76%）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "最新月營收年增率 +8.7%",
+          "pts": "+14",
+          "max": 20,
+          "pct": 70
+        },
+        {
+          "label": "27 同族群轉強 3 檔",
+          "pts": "+15",
+          "max": 15,
+          "pct": 100
+        },
+        {
+          "label": "券資比 12.4%（籌碼安定度）",
+          "pts": "+10",
+          "max": 15,
+          "pct": 66
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "3706",
+      "name": "神達",
+      "sector": "25",
+      "price": 73.0,
+      "changePct": 0.97,
+      "avgVol5d": 22922,
+      "pe": 14.31,
+      "pb": 1.36,
+      "yieldPct": 5.48,
+      "shortRatio": 12.85,
+      "revYoY": 119.12,
+      "instDays": 12,
+      "instNetLots": 8580,
+      "trustLots": 14310,
+      "ma5": 68.86,
+      "ma10": 64.61,
+      "ma20": 63.05,
+      "entryZone": "63.4 - 72.6",
+      "stopLoss": 61.2,
+      "takeProfit": 81.8,
+      "isRedCandle": true,
+      "shortScore": 79,
+      "longScore": 100,
+      "tag": "BOTH",
+      "breakdown": [
+        {
+          "label": "法人連買 12 日（買賣超 +8,580 張）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "收盤 73.0 vs 月線 63.05（漲跌 +0.97%）",
+          "pts": "+15",
+          "max": 25,
+          "pct": 60
+        },
+        {
+          "label": "最新月營收年增率 +119.1%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "25 同族群轉強 1 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 12.8%（籌碼安定度）",
+          "pts": "+10",
+          "max": 15,
+          "pct": 66
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "2072",
+      "name": "世紀能源",
+      "sector": "35",
+      "price": 81.7,
+      "changePct": 2.51,
+      "avgVol5d": 589,
+      "pe": 5.22,
+      "pb": 0.67,
+      "yieldPct": 8.67,
+      "shortRatio": 0.12,
+      "revYoY": 20.08,
+      "instDays": 1,
+      "instNetLots": 54,
+      "trustLots": 0,
+      "ma5": 77.66,
+      "ma10": 78.13,
+      "ma20": 78.13,
+      "entryZone": "78.5 - 81.3",
+      "stopLoss": 75.8,
+      "takeProfit": 91.5,
+      "isRedCandle": true,
+      "shortScore": 74,
+      "longScore": 100,
+      "tag": "BOTH",
+      "breakdown": [
+        {
+          "label": "法人連買 1 日（買賣超 +54 張）",
+          "pts": "+15",
+          "max": 25,
+          "pct": 60
+        },
+        {
+          "label": "收盤 81.7 vs 月線 78.13（漲跌 +2.51%）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "最新月營收年增率 +20.1%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "35 同族群轉強 1 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 0.1%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "2347",
+      "name": "聯強",
+      "sector": "29",
+      "price": 73.2,
+      "changePct": -0.95,
+      "avgVol5d": 6009,
+      "pe": 8.41,
+      "pb": 1.32,
+      "yieldPct": 5.74,
+      "shortRatio": 0.35,
+      "revYoY": 27.02,
+      "instDays": 0,
+      "instNetLots": -692,
+      "trustLots": 993,
+      "ma5": 74.16,
+      "ma10": 72.87,
+      "ma20": 72.55,
+      "entryZone": "72.9 - 72.9",
+      "stopLoss": 70.4,
+      "takeProfit": 82.0,
+      "isRedCandle": false,
+      "shortScore": 74,
+      "longScore": 100,
+      "tag": "BOTH",
+      "breakdown": [
+        {
+          "label": "法人連買 0 日（買賣超 -692 張）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "收盤 73.2 vs 月線 72.55（漲跌 -0.95%）",
+          "pts": "+15",
+          "max": 25,
+          "pct": 60
+        },
+        {
+          "label": "最新月營收年增率 +27.0%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "29 同族群轉強 2 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 0.3%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "2353",
+      "name": "宏碁",
+      "sector": "25",
+      "price": 28.7,
+      "changePct": -0.52,
+      "avgVol5d": 8242,
+      "pe": 14.21,
+      "pb": 1.08,
+      "yieldPct": 4.53,
+      "shortRatio": 3.95,
+      "revYoY": 24.25,
+      "instDays": 4,
+      "instNetLots": 2217,
+      "trustLots": -849,
+      "ma5": 28.59,
+      "ma10": 28.09,
+      "ma20": 28.15,
+      "entryZone": "28.3 - 28.6",
+      "stopLoss": 27.3,
+      "takeProfit": 32.1,
+      "isRedCandle": false,
+      "shortScore": 74,
+      "longScore": 100,
+      "tag": "BOTH",
+      "breakdown": [
+        {
+          "label": "法人連買 4 日（買賣超 +2,217 張）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "收盤 28.7 vs 月線 28.15（漲跌 -0.52%）",
           "pts": "+15",
           "max": 25,
           "pct": 60
@@ -342,72 +401,13 @@
           "pct": 100
         },
         {
-          "label": "25 同族群轉強 5 檔",
-          "pts": "+15",
+          "label": "25 同族群轉強 1 檔",
+          "pts": "+9",
           "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 3.9%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "2362",
-      "name": "藍天",
-      "sector": "25",
-      "price": 39.4,
-      "changePct": 2.34,
-      "avgVol5d": 650,
-      "pe": 8.6,
-      "pb": 0.48,
-      "yieldPct": 5.08,
-      "shortRatio": 0.16,
-      "revYoY": 30.49,
-      "instDays": 1,
-      "instNetLots": 21,
-      "trustLots": 0,
-      "ma5": 38.35,
-      "ma10": 38.35,
-      "ma20": 38.35,
-      "entryZone": "38.5 - 39.2",
-      "stopLoss": 37.2,
-      "takeProfit": 44.1,
-      "isRedCandle": true,
-      "shortScore": 80,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 1 日（買賣超 +21 張）",
-          "pts": "+15",
-          "max": 25,
           "pct": 60
         },
         {
-          "label": "收盤 39.4 vs 月線 38.35（漲跌 +2.34%）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "最新月營收年增率 +30.5%",
-          "pts": "+20",
-          "max": 20,
-          "pct": 100
-        },
-        {
-          "label": "25 同族群轉強 5 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 0.2%（籌碼安定度）",
+          "label": "券資比 4.0%（籌碼安定度）",
           "pts": "+5",
           "max": 15,
           "pct": 33
@@ -419,36 +419,36 @@
       "code": "2382",
       "name": "廣達",
       "sector": "25",
-      "price": 286.5,
-      "changePct": 0.35,
-      "avgVol5d": 23564,
-      "pe": 11.69,
-      "pb": 3.41,
-      "yieldPct": 5.45,
-      "shortRatio": 3.55,
+      "price": 289.5,
+      "changePct": 1.05,
+      "avgVol5d": 25074,
+      "pe": 11.81,
+      "pb": 3.45,
+      "yieldPct": 5.39,
+      "shortRatio": 5.37,
       "revYoY": 91.89,
-      "instDays": 12,
-      "instNetLots": 1998,
-      "trustLots": 15484,
-      "ma5": 277.5,
-      "ma10": 270.9,
-      "ma20": 270.39,
-      "entryZone": "271.7 - 285.1",
-      "stopLoss": 262.3,
-      "takeProfit": 320.9,
+      "instDays": 13,
+      "instNetLots": 7939,
+      "trustLots": 15449,
+      "ma5": 282.6,
+      "ma10": 273.0,
+      "ma20": 271.67,
+      "entryZone": "273.0 - 288.1",
+      "stopLoss": 263.5,
+      "takeProfit": 324.2,
       "isRedCandle": true,
-      "shortScore": 80,
+      "shortScore": 74,
       "longScore": 100,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 12 日（買賣超 +1,998 張）",
+          "label": "法人連買 13 日（買賣超 +7,939 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 286.5 vs 月線 270.39（漲跌 +0.35%）",
+          "label": "收盤 289.5 vs 月線 271.67（漲跌 +1.05%）",
           "pts": "+15",
           "max": 25,
           "pct": 60
@@ -460,327 +460,13 @@
           "pct": 100
         },
         {
-          "label": "25 同族群轉強 5 檔",
-          "pts": "+15",
+          "label": "25 同族群轉強 1 檔",
+          "pts": "+9",
           "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 3.5%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": [
-        {
-          "title": "台股命運繫於黃仁勳！謝金河揭後市走向　點名廣達1訊號",
-          "source": "財經新聞 RSS",
-          "sentiment": "中性",
-          "time": "Wed, 23 Dec 2026"
-        },
-        {
-          "title": "OpenAI最強機器人代理模型問世 鴻海、廣達、緯創可望受惠",
-          "source": "財經新聞 RSS",
-          "sentiment": "利多",
-          "time": "Tue, 22 Dec 2026"
-        },
-        {
-          "title": "AI利空多到怕？鴻海、廣達、緯創…3檔老AI還有肉嗎？官股法人喊撿便宜 曝最新目標價",
-          "source": "財經新聞 RSS",
-          "sentiment": "利多",
-          "time": "Tue, 22 Dec 2026"
-        }
-      ]
-    },
-    {
-      "code": "2543",
-      "name": "皇昌",
-      "sector": "14",
-      "price": 27.8,
-      "changePct": 2.21,
-      "avgVol5d": 1031,
-      "pe": 9.06,
-      "pb": 1.45,
-      "yieldPct": 5.5,
-      "shortRatio": 0.35,
-      "revYoY": 32.15,
-      "instDays": 2,
-      "instNetLots": 344,
-      "trustLots": 0,
-      "ma5": 26.31,
-      "ma10": 25.95,
-      "ma20": 25.87,
-      "entryZone": "26.0 - 27.7",
-      "stopLoss": 25.1,
-      "takeProfit": 31.1,
-      "isRedCandle": true,
-      "shortScore": 80,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 2 日（買賣超 +344 張）",
-          "pts": "+15",
-          "max": 25,
           "pct": 60
         },
         {
-          "label": "收盤 27.8 vs 月線 25.87（漲跌 +2.21%）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "最新月營收年增率 +32.1%",
-          "pts": "+20",
-          "max": 20,
-          "pct": 100
-        },
-        {
-          "label": "14 同族群轉強 3 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 0.3%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "2603",
-      "name": "長榮",
-      "sector": "15",
-      "price": 259.5,
-      "changePct": -0.95,
-      "avgVol5d": 9930,
-      "pe": 7.07,
-      "pb": 0.92,
-      "yieldPct": 6.17,
-      "shortRatio": 5.26,
-      "revYoY": 83.57,
-      "instDays": 0,
-      "instNetLots": -440,
-      "trustLots": 1171,
-      "ma5": 253.7,
-      "ma10": 254.1,
-      "ma20": 256.89,
-      "entryZone": "258.2 - 258.2",
-      "stopLoss": 249.2,
-      "takeProfit": 290.6,
-      "isRedCandle": false,
-      "shortScore": 80,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 0 日（買賣超 -440 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 259.5 vs 月線 256.89（漲跌 -0.95%）",
-          "pts": "+15",
-          "max": 25,
-          "pct": 60
-        },
-        {
-          "label": "最新月營收年增率 +83.6%",
-          "pts": "+20",
-          "max": 20,
-          "pct": 100
-        },
-        {
-          "label": "15 同族群轉強 6 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 5.3%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "2606",
-      "name": "裕民",
-      "sector": "15",
-      "price": 67.9,
-      "changePct": 0.0,
-      "avgVol5d": 2622,
-      "pe": 9.24,
-      "pb": 1.35,
-      "yieldPct": 4.12,
-      "shortRatio": 0.87,
-      "revYoY": 35.09,
-      "instDays": 4,
-      "instNetLots": 16,
-      "trustLots": 434,
-      "ma5": 66.32,
-      "ma10": 66.59,
-      "ma20": 67.17,
-      "entryZone": "67.5 - 67.6",
-      "stopLoss": 65.2,
-      "takeProfit": 76.0,
-      "isRedCandle": false,
-      "shortScore": 80,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 4 日（買賣超 +16 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 67.9 vs 月線 67.17（漲跌 +0.00%）",
-          "pts": "+15",
-          "max": 25,
-          "pct": 60
-        },
-        {
-          "label": "最新月營收年增率 +35.1%",
-          "pts": "+20",
-          "max": 20,
-          "pct": 100
-        },
-        {
-          "label": "15 同族群轉強 6 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 0.9%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "2607",
-      "name": "榮運",
-      "sector": "15",
-      "price": 57.2,
-      "changePct": -0.17,
-      "avgVol5d": 2038,
-      "pe": 11.02,
-      "pb": 0.92,
-      "yieldPct": 4.72,
-      "shortRatio": 0.28,
-      "revYoY": 80.32,
-      "instDays": 2,
-      "instNetLots": 197,
-      "trustLots": 800,
-      "ma5": 56.2,
-      "ma10": 55.88,
-      "ma20": 55.88,
-      "entryZone": "56.2 - 56.9",
-      "stopLoss": 54.2,
-      "takeProfit": 64.1,
-      "isRedCandle": false,
-      "shortScore": 80,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 2 日（買賣超 +197 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 57.2 vs 月線 55.88（漲跌 -0.17%）",
-          "pts": "+15",
-          "max": 25,
-          "pct": 60
-        },
-        {
-          "label": "最新月營收年增率 +80.3%",
-          "pts": "+20",
-          "max": 20,
-          "pct": 100
-        },
-        {
-          "label": "15 同族群轉強 6 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 0.3%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "2617",
-      "name": "台航",
-      "sector": "15",
-      "price": 29.2,
-      "changePct": 2.82,
-      "avgVol5d": 1097,
-      "pe": 8.27,
-      "pb": 0.65,
-      "yieldPct": 5.14,
-      "shortRatio": 0.0,
-      "revYoY": 31.64,
-      "instDays": 2,
-      "instNetLots": 554,
-      "trustLots": 0,
-      "ma5": 27.55,
-      "ma10": 27.49,
-      "ma20": 27.49,
-      "entryZone": "27.6 - 29.1",
-      "stopLoss": 26.7,
-      "takeProfit": 32.7,
-      "isRedCandle": true,
-      "shortScore": 80,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 2 日（買賣超 +554 張）",
-          "pts": "+15",
-          "max": 25,
-          "pct": 60
-        },
-        {
-          "label": "收盤 29.2 vs 月線 27.49（漲跌 +2.82%）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "最新月營收年增率 +31.6%",
-          "pts": "+20",
-          "max": 20,
-          "pct": 100
-        },
-        {
-          "label": "15 同族群轉強 6 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 0.0%（籌碼安定度）",
+          "label": "券資比 5.4%（籌碼安定度）",
           "pts": "+5",
           "max": 15,
           "pct": 33
@@ -792,36 +478,36 @@
       "code": "3209",
       "name": "全科",
       "sector": "29",
-      "price": 44.95,
-      "changePct": 1.93,
-      "avgVol5d": 1081,
-      "pe": 7.03,
-      "pb": 1.82,
-      "yieldPct": 5.56,
+      "price": 44.15,
+      "changePct": -1.78,
+      "avgVol5d": 969,
+      "pe": 6.91,
+      "pb": 1.79,
+      "yieldPct": 5.66,
       "shortRatio": 0.14,
       "revYoY": 46.85,
-      "instDays": 5,
-      "instNetLots": 334,
+      "instDays": 6,
+      "instNetLots": 88,
       "trustLots": 0,
-      "ma5": 43.1,
-      "ma10": 42.88,
-      "ma20": 43.42,
-      "entryZone": "43.6 - 44.7",
-      "stopLoss": 42.1,
-      "takeProfit": 50.3,
-      "isRedCandle": true,
-      "shortScore": 80,
+      "ma5": 43.72,
+      "ma10": 42.87,
+      "ma20": 43.47,
+      "entryZone": "43.7 - 43.9",
+      "stopLoss": 42.2,
+      "takeProfit": 49.4,
+      "isRedCandle": false,
+      "shortScore": 74,
       "longScore": 100,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 5 日（買賣超 +334 張）",
+          "label": "法人連買 6 日（買賣超 +88 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 44.95 vs 月線 43.42（漲跌 +1.93%）",
+          "label": "收盤 44.15 vs 月線 43.47（漲跌 -1.78%）",
           "pts": "+15",
           "max": 25,
           "pct": 60
@@ -833,10 +519,10 @@
           "pct": 100
         },
         {
-          "label": "29 同族群轉強 3 檔",
-          "pts": "+15",
+          "label": "29 同族群轉強 2 檔",
+          "pts": "+9",
           "max": 15,
-          "pct": 100
+          "pct": 60
         },
         {
           "label": "券資比 0.1%（籌碼安定度）",
@@ -851,36 +537,36 @@
       "code": "3703",
       "name": "欣陸",
       "sector": "14",
-      "price": 22.8,
-      "changePct": -1.3,
-      "avgVol5d": 1545,
-      "pe": 8.29,
+      "price": 22.75,
+      "changePct": -0.22,
+      "avgVol5d": 1515,
+      "pe": 8.27,
       "pb": 0.67,
-      "yieldPct": 4.61,
+      "yieldPct": 4.62,
       "shortRatio": 0.04,
       "revYoY": 61.03,
-      "instDays": 3,
-      "instNetLots": 205,
+      "instDays": 4,
+      "instNetLots": 183,
       "trustLots": 0,
-      "ma5": 22.1,
-      "ma10": 22.09,
-      "ma20": 21.94,
-      "entryZone": "22.1 - 22.7",
+      "ma5": 22.38,
+      "ma10": 22.18,
+      "ma20": 22.0,
+      "entryZone": "22.1 - 22.6",
       "stopLoss": 21.3,
       "takeProfit": 25.5,
       "isRedCandle": false,
-      "shortScore": 80,
+      "shortScore": 74,
       "longScore": 100,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 3 日（買賣超 +205 張）",
+          "label": "法人連買 4 日（買賣超 +183 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 22.8 vs 月線 21.94（漲跌 -1.30%）",
+          "label": "收盤 22.75 vs 月線 22.0（漲跌 -0.22%）",
           "pts": "+15",
           "max": 25,
           "pct": 60
@@ -892,10 +578,10 @@
           "pct": 100
         },
         {
-          "label": "14 同族群轉強 3 檔",
-          "pts": "+15",
+          "label": "14 同族群轉強 1 檔",
+          "pts": "+9",
           "max": 15,
-          "pct": 100
+          "pct": 60
         },
         {
           "label": "券資比 0.0%（籌碼安定度）",
@@ -910,36 +596,36 @@
       "code": "4938",
       "name": "和碩",
       "sector": "25",
-      "price": 84.3,
-      "changePct": -0.71,
-      "avgVol5d": 5377,
-      "pe": 14.74,
-      "pb": 1.02,
-      "yieldPct": 4.76,
-      "shortRatio": 1.77,
+      "price": 83.1,
+      "changePct": -1.42,
+      "avgVol5d": 4990,
+      "pe": 14.53,
+      "pb": 1.0,
+      "yieldPct": 4.83,
+      "shortRatio": 1.72,
       "revYoY": 31.73,
-      "instDays": 5,
-      "instNetLots": 358,
-      "trustLots": -675,
-      "ma5": 82.62,
-      "ma10": 81.8,
-      "ma20": 82.45,
-      "entryZone": "82.9 - 83.9",
+      "instDays": 6,
+      "instNetLots": 364,
+      "trustLots": -384,
+      "ma5": 83.28,
+      "ma10": 81.82,
+      "ma20": 82.49,
+      "entryZone": "82.9 - 82.9",
       "stopLoss": 80.0,
-      "takeProfit": 94.4,
+      "takeProfit": 93.1,
       "isRedCandle": false,
-      "shortScore": 80,
+      "shortScore": 74,
       "longScore": 100,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 5 日（買賣超 +358 張）",
+          "label": "法人連買 6 日（買賣超 +364 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 84.3 vs 月線 82.45（漲跌 -0.71%）",
+          "label": "收盤 83.1 vs 月線 82.49（漲跌 -1.42%）",
           "pts": "+15",
           "max": 25,
           "pct": 60
@@ -951,72 +637,13 @@
           "pct": 100
         },
         {
-          "label": "25 同族群轉強 5 檔",
-          "pts": "+15",
+          "label": "25 同族群轉強 1 檔",
+          "pts": "+9",
           "max": 15,
-          "pct": 100
+          "pct": 60
         },
         {
-          "label": "券資比 1.8%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "5388",
-      "name": "中磊",
-      "sector": "27",
-      "price": 93.2,
-      "changePct": 9.91,
-      "avgVol5d": 14889,
-      "pe": 17.82,
-      "pb": 1.67,
-      "yieldPct": 2.68,
-      "shortRatio": 3.76,
-      "revYoY": 55.0,
-      "instDays": 5,
-      "instNetLots": 4974,
-      "trustLots": 0,
-      "ma5": 81.1,
-      "ma10": 75.99,
-      "ma20": 73.86,
-      "entryZone": "74.2 - 92.7",
-      "stopLoss": 71.6,
-      "takeProfit": 104.4,
-      "isRedCandle": true,
-      "shortScore": 90,
-      "longScore": 90,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 5 日（買賣超 +4,974 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 93.2 vs 月線 73.86（漲跌 +9.91%）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "最新月營收年增率 +55.0%",
-          "pts": "+20",
-          "max": 20,
-          "pct": 100
-        },
-        {
-          "label": "27 同族群轉強 4 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 3.8%（籌碼安定度）",
+          "label": "券資比 1.7%（籌碼安定度）",
           "pts": "+5",
           "max": 15,
           "pct": 33
@@ -1028,36 +655,36 @@
       "code": "6669",
       "name": "緯穎",
       "sector": "25",
-      "price": 1625.0,
-      "changePct": -2.99,
-      "avgVol5d": 8016,
-      "pe": 14.33,
-      "pb": 5.05,
-      "yieldPct": 10.11,
-      "shortRatio": 5.2,
+      "price": 1545.0,
+      "changePct": -4.92,
+      "avgVol5d": 8046,
+      "pe": 13.63,
+      "pb": 4.8,
+      "yieldPct": 10.63,
+      "shortRatio": 4.98,
       "revYoY": 77.08,
-      "instDays": 3,
-      "instNetLots": 388,
-      "trustLots": 3738,
-      "ma5": 1594.0,
-      "ma10": 1510.0,
-      "ma20": 1516.79,
-      "entryZone": "1524.4 - 1616.9",
-      "stopLoss": 1471.3,
-      "takeProfit": 1820.0,
+      "instDays": 4,
+      "instNetLots": 736,
+      "trustLots": 3435,
+      "ma5": 1602.0,
+      "ma10": 1516.0,
+      "ma20": 1518.67,
+      "entryZone": "1526.3 - 1537.3",
+      "stopLoss": 1473.1,
+      "takeProfit": 1730.4,
       "isRedCandle": false,
-      "shortScore": 80,
+      "shortScore": 74,
       "longScore": 100,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 3 日（買賣超 +388 張）",
+          "label": "法人連買 4 日（買賣超 +736 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 1625.0 vs 月線 1516.79（漲跌 -2.99%）",
+          "label": "收盤 1545.0 vs 月線 1518.67（漲跌 -4.92%）",
           "pts": "+15",
           "max": 25,
           "pct": 60
@@ -1069,13 +696,13 @@
           "pct": 100
         },
         {
-          "label": "25 同族群轉強 5 檔",
-          "pts": "+15",
+          "label": "25 同族群轉強 1 檔",
+          "pts": "+9",
           "max": 15,
-          "pct": 100
+          "pct": 60
         },
         {
-          "label": "券資比 5.2%（籌碼安定度）",
+          "label": "券資比 5.0%（籌碼安定度）",
           "pts": "+5",
           "max": 15,
           "pct": 33
@@ -1087,36 +714,36 @@
       "code": "8112",
       "name": "至上",
       "sector": "29",
-      "price": 78.4,
-      "changePct": 0.51,
-      "avgVol5d": 3313,
-      "pe": 4.2,
-      "pb": 1.57,
-      "yieldPct": 4.85,
-      "shortRatio": 5.59,
+      "price": 78.1,
+      "changePct": -0.38,
+      "avgVol5d": 2795,
+      "pe": 4.19,
+      "pb": 1.56,
+      "yieldPct": 4.87,
+      "shortRatio": 5.58,
       "revYoY": 45.31,
-      "instDays": 8,
-      "instNetLots": 700,
-      "trustLots": 260,
-      "ma5": 77.04,
-      "ma10": 76.01,
-      "ma20": 76.61,
-      "entryZone": "77.0 - 78.0",
-      "stopLoss": 74.3,
-      "takeProfit": 87.8,
+      "instDays": 0,
+      "instNetLots": -123,
+      "trustLots": 400,
+      "ma5": 77.66,
+      "ma10": 76.19,
+      "ma20": 76.71,
+      "entryZone": "77.1 - 77.7",
+      "stopLoss": 74.4,
+      "takeProfit": 87.5,
       "isRedCandle": true,
-      "shortScore": 80,
+      "shortScore": 74,
       "longScore": 100,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 8 日（買賣超 +700 張）",
+          "label": "法人連買 0 日（買賣超 -123 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 78.4 vs 月線 76.61（漲跌 +0.51%）",
+          "label": "收盤 78.1 vs 月線 76.71（漲跌 -0.38%）",
           "pts": "+15",
           "max": 25,
           "pct": 60
@@ -1128,10 +755,10 @@
           "pct": 100
         },
         {
-          "label": "29 同族群轉強 3 檔",
-          "pts": "+15",
+          "label": "29 同族群轉強 2 檔",
+          "pts": "+9",
           "max": 15,
-          "pct": 100
+          "pct": 60
         },
         {
           "label": "券資比 5.6%（籌碼安定度）",
@@ -1143,57 +770,57 @@
       "news": []
     },
     {
-      "code": "8926",
-      "name": "台汽電",
-      "sector": "23",
-      "price": 56.0,
-      "changePct": 2.0,
-      "avgVol5d": 14340,
-      "pe": 14.21,
-      "pb": 2.29,
-      "yieldPct": 3.79,
-      "shortRatio": 10.52,
-      "revYoY": 695.41,
-      "instDays": 9,
-      "instNetLots": 1206,
-      "trustLots": 3247,
-      "ma5": 54.48,
-      "ma10": 51.27,
-      "ma20": 50.1,
-      "entryZone": "50.4 - 55.7",
-      "stopLoss": 48.6,
-      "takeProfit": 62.7,
+      "code": "2451",
+      "name": "創見",
+      "sector": "24",
+      "price": 291.5,
+      "changePct": 1.39,
+      "avgVol5d": 9778,
+      "pe": 4.16,
+      "pb": 2.77,
+      "yieldPct": 4.04,
+      "shortRatio": 32.13,
+      "revYoY": 93.36,
+      "instDays": 8,
+      "instNetLots": 5345,
+      "trustLots": 6605,
+      "ma5": 276.9,
+      "ma10": 251.25,
+      "ma20": 244.83,
+      "entryZone": "246.1 - 290.0",
+      "stopLoss": 237.5,
+      "takeProfit": 326.5,
       "isRedCandle": true,
-      "shortScore": 89,
-      "longScore": 90,
+      "shortScore": 73,
+      "longScore": 100,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 9 日（買賣超 +1,206 張）",
+          "label": "法人連買 8 日（買賣超 +5,345 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 56.0 vs 月線 50.1（漲跌 +2.00%）",
-          "pts": "+25",
+          "label": "收盤 291.5 vs 月線 244.83（漲跌 +1.39%）",
+          "pts": "+15",
           "max": 25,
-          "pct": 100
+          "pct": 60
         },
         {
-          "label": "最新月營收年增率 +695.4%",
+          "label": "最新月營收年增率 +93.4%",
           "pts": "+20",
           "max": 20,
           "pct": 100
         },
         {
-          "label": "23 同族群轉強 1 檔",
-          "pts": "+9",
+          "label": "24 同族群轉強 0 檔",
+          "pts": "+3",
           "max": 15,
-          "pct": 60
+          "pct": 20
         },
         {
-          "label": "券資比 10.5%（籌碼安定度）",
+          "label": "券資比 32.1%（籌碼安定度）",
           "pts": "+10",
           "max": 15,
           "pct": 66
@@ -1202,293 +829,57 @@
       "news": []
     },
     {
-      "code": "2393",
-      "name": "億光",
-      "sector": "26",
-      "price": 59.8,
-      "changePct": -0.5,
-      "avgVol5d": 2422,
-      "pe": 12.18,
-      "pb": 1.33,
-      "yieldPct": 7.53,
-      "shortRatio": 1.04,
-      "revYoY": 17.34,
-      "instDays": 2,
-      "instNetLots": 65,
-      "trustLots": 602,
-      "ma5": 59.06,
-      "ma10": 59.63,
-      "ma20": 59.68,
-      "entryZone": "60.0 - 60.0",
-      "stopLoss": 57.9,
-      "takeProfit": 67.0,
-      "isRedCandle": false,
-      "shortScore": 74,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 2 日（買賣超 +65 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 59.8 vs 月線 59.68（漲跌 -0.50%）",
-          "pts": "+15",
-          "max": 25,
-          "pct": 60
-        },
-        {
-          "label": "最新月營收年增率 +17.3%",
-          "pts": "+14",
-          "max": 20,
-          "pct": 70
-        },
-        {
-          "label": "26 同族群轉強 8 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 1.0%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "3005",
-      "name": "神基",
-      "sector": "25",
-      "price": 122.0,
-      "changePct": 0.83,
-      "avgVol5d": 6621,
-      "pe": 14.58,
-      "pb": 2.82,
-      "yieldPct": 5.57,
-      "shortRatio": 0.49,
-      "revYoY": 15.0,
-      "instDays": 6,
-      "instNetLots": 2487,
-      "trustLots": 2370,
-      "ma5": 113.8,
-      "ma10": 108.1,
-      "ma20": 105.71,
-      "entryZone": "106.2 - 121.4",
-      "stopLoss": 102.5,
-      "takeProfit": 136.6,
-      "isRedCandle": true,
-      "shortScore": 74,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 6 日（買賣超 +2,487 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 122.0 vs 月線 105.71（漲跌 +0.83%）",
-          "pts": "+15",
-          "max": 25,
-          "pct": 60
-        },
-        {
-          "label": "最新月營收年增率 +15.0%",
-          "pts": "+14",
-          "max": 20,
-          "pct": 70
-        },
-        {
-          "label": "25 同族群轉強 5 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 0.5%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "3596",
-      "name": "智易",
+      "code": "5388",
+      "name": "中磊",
       "sector": "27",
-      "price": 189.5,
-      "changePct": 9.86,
-      "avgVol5d": 5801,
-      "pe": 14.53,
-      "pb": 2.43,
-      "yieldPct": 4.75,
-      "shortRatio": 8.71,
-      "revYoY": 8.66,
-      "instDays": 5,
-      "instNetLots": 1761,
-      "trustLots": 1271,
-      "ma5": 163.5,
-      "ma10": 152.6,
-      "ma20": 148.18,
-      "entryZone": "148.9 - 188.6",
-      "stopLoss": 143.7,
-      "takeProfit": 212.2,
+      "price": 102.0,
+      "changePct": 9.44,
+      "avgVol5d": 34059,
+      "pe": 19.5,
+      "pb": 1.82,
+      "yieldPct": 2.45,
+      "shortRatio": 9.54,
+      "revYoY": 55.0,
+      "instDays": 6,
+      "instNetLots": 23364,
+      "trustLots": 963,
+      "ma5": 86.68,
+      "ma10": 79.26,
+      "ma20": 75.74,
+      "entryZone": "76.1 - 101.5",
+      "stopLoss": 73.5,
+      "takeProfit": 114.2,
       "isRedCandle": true,
-      "shortScore": 84,
-      "longScore": 90,
+      "shortScore": 90,
+      "longScore": 83,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 5 日（買賣超 +1,761 張）",
+          "label": "法人連買 6 日（買賣超 +23,364 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 189.5 vs 月線 148.18（漲跌 +9.86%）",
+          "label": "收盤 102.0 vs 月線 75.74（漲跌 +9.44%）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "最新月營收年增率 +8.7%",
-          "pts": "+14",
-          "max": 20,
-          "pct": 70
-        },
-        {
-          "label": "27 同族群轉強 4 檔",
-          "pts": "+15",
-          "max": 15,
-          "pct": 100
-        },
-        {
-          "label": "券資比 8.7%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "9939",
-      "name": "宏全",
-      "sector": "20",
-      "price": 136.0,
-      "changePct": 0.74,
-      "avgVol5d": 2439,
-      "pe": 11.99,
-      "pb": 1.89,
-      "yieldPct": 4.56,
-      "shortRatio": 1.64,
-      "revYoY": 24.01,
-      "instDays": 5,
-      "instNetLots": 872,
-      "trustLots": 198,
-      "ma5": 130.2,
-      "ma10": 126.9,
-      "ma20": 125.54,
-      "entryZone": "126.2 - 135.3",
-      "stopLoss": 121.8,
-      "takeProfit": 152.3,
-      "isRedCandle": true,
-      "shortScore": 74,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 5 日（買賣超 +872 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 136.0 vs 月線 125.54（漲跌 +0.74%）",
-          "pts": "+15",
-          "max": 25,
-          "pct": 60
-        },
-        {
-          "label": "最新月營收年增率 +24.0%",
+          "label": "最新月營收年增率 +55.0%",
           "pts": "+20",
           "max": 20,
           "pct": 100
         },
         {
-          "label": "20 同族群轉強 2 檔",
-          "pts": "+9",
-          "max": 15,
-          "pct": 60
-        },
-        {
-          "label": "券資比 1.6%（籌碼安定度）",
-          "pts": "+5",
-          "max": 15,
-          "pct": 33
-        }
-      ],
-      "news": []
-    },
-    {
-      "code": "9958",
-      "name": "世紀鋼",
-      "sector": "10",
-      "price": 60.6,
-      "changePct": -0.16,
-      "avgVol5d": 1192,
-      "pe": 9.6,
-      "pb": 1.18,
-      "yieldPct": 7.43,
-      "shortRatio": 0.15,
-      "revYoY": 46.55,
-      "instDays": 5,
-      "instNetLots": 22,
-      "trustLots": 0,
-      "ma5": 60.28,
-      "ma10": 59.76,
-      "ma20": 58.84,
-      "entryZone": "59.1 - 60.3",
-      "stopLoss": 57.1,
-      "takeProfit": 67.9,
-      "isRedCandle": true,
-      "shortScore": 74,
-      "longScore": 100,
-      "tag": "BOTH",
-      "breakdown": [
-        {
-          "label": "法人連買 5 日（買賣超 +22 張）",
-          "pts": "+25",
-          "max": 25,
-          "pct": 100
-        },
-        {
-          "label": "收盤 60.6 vs 月線 58.84（漲跌 -0.16%）",
+          "label": "27 同族群轉強 3 檔",
           "pts": "+15",
-          "max": 25,
-          "pct": 60
-        },
-        {
-          "label": "最新月營收年增率 +46.5%",
-          "pts": "+20",
-          "max": 20,
+          "max": 15,
           "pct": 100
         },
         {
-          "label": "10 同族群轉強 1 檔",
-          "pts": "+9",
-          "max": 15,
-          "pct": 60
-        },
-        {
-          "label": "券資比 0.1%（籌碼安定度）",
+          "label": "券資比 9.5%（籌碼安定度）",
           "pts": "+5",
           "max": 15,
           "pct": 33
@@ -1497,54 +888,54 @@
       "news": []
     },
     {
-      "code": "2489",
-      "name": "瑞軒",
-      "sector": "26",
-      "price": 28.95,
-      "changePct": -0.86,
-      "avgVol5d": 5719,
-      "pe": 19.97,
-      "pb": 1.29,
-      "yieldPct": 4.15,
+      "code": "2607",
+      "name": "榮運",
+      "sector": "15",
+      "price": 56.0,
+      "changePct": -2.1,
+      "avgVol5d": 1749,
+      "pe": 10.79,
+      "pb": 0.9,
+      "yieldPct": 4.82,
       "shortRatio": 0.28,
-      "revYoY": 48.47,
-      "instDays": 3,
-      "instNetLots": 434,
-      "trustLots": -6,
-      "ma5": 28.59,
-      "ma10": 28.29,
-      "ma20": 28.74,
-      "entryZone": "28.9 - 28.9",
-      "stopLoss": 27.9,
-      "takeProfit": 32.4,
+      "revYoY": 80.32,
+      "instDays": 0,
+      "instNetLots": -40,
+      "trustLots": 492,
+      "ma5": 56.54,
+      "ma10": 55.9,
+      "ma20": 55.9,
+      "entryZone": "56.2 - 56.2",
+      "stopLoss": 54.2,
+      "takeProfit": 62.7,
       "isRedCandle": false,
-      "shortScore": 80,
-      "longScore": 93,
-      "tag": "BOTH",
+      "shortScore": 68,
+      "longScore": 100,
+      "tag": "SHORT",
       "breakdown": [
         {
-          "label": "法人連買 3 日（買賣超 +434 張）",
+          "label": "法人連買 0 日（買賣超 -40 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 28.95 vs 月線 28.74（漲跌 -0.86%）",
+          "label": "收盤 56.0 vs 月線 55.9（漲跌 -2.10%）",
           "pts": "+15",
           "max": 25,
           "pct": 60
         },
         {
-          "label": "最新月營收年增率 +48.5%",
+          "label": "最新月營收年增率 +80.3%",
           "pts": "+20",
           "max": 20,
           "pct": 100
         },
         {
-          "label": "26 同族群轉強 8 檔",
-          "pts": "+15",
+          "label": "15 同族群轉強 0 檔",
+          "pts": "+3",
           "max": 15,
-          "pct": 100
+          "pct": 20
         },
         {
           "label": "券資比 0.3%（籌碼安定度）",
@@ -1556,39 +947,216 @@
       "news": []
     },
     {
-      "code": "3023",
-      "name": "信邦",
-      "sector": "28",
-      "price": 303.0,
-      "changePct": 7.45,
-      "avgVol5d": 1584,
-      "pe": 21.47,
-      "pb": 4.1,
-      "yieldPct": 3.3,
-      "shortRatio": 1.45,
-      "revYoY": 35.34,
-      "instDays": 4,
-      "instNetLots": 711,
-      "trustLots": 617,
-      "ma5": 285.6,
-      "ma10": 286.85,
-      "ma20": 286.32,
-      "entryZone": "287.8 - 301.5",
-      "stopLoss": 277.7,
-      "takeProfit": 339.4,
+      "code": "3005",
+      "name": "神基",
+      "sector": "25",
+      "price": 123.0,
+      "changePct": 0.82,
+      "avgVol5d": 7016,
+      "pe": 14.7,
+      "pb": 2.84,
+      "yieldPct": 5.52,
+      "shortRatio": 1.67,
+      "revYoY": 15.0,
+      "instDays": 7,
+      "instNetLots": 1327,
+      "trustLots": 2182,
+      "ma5": 117.2,
+      "ma10": 110.4,
+      "ma20": 106.86,
+      "entryZone": "107.4 - 122.4",
+      "stopLoss": 103.7,
+      "takeProfit": 137.8,
       "isRedCandle": true,
-      "shortScore": 90,
-      "longScore": 83,
-      "tag": "BOTH",
+      "shortScore": 68,
+      "longScore": 100,
+      "tag": "SHORT",
       "breakdown": [
         {
-          "label": "法人連買 4 日（買賣超 +711 張）",
+          "label": "法人連買 7 日（買賣超 +1,327 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 303.0 vs 月線 286.32（漲跌 +7.45%）",
+          "label": "收盤 123.0 vs 月線 106.86（漲跌 +0.82%）",
+          "pts": "+15",
+          "max": 25,
+          "pct": 60
+        },
+        {
+          "label": "最新月營收年增率 +15.0%",
+          "pts": "+14",
+          "max": 20,
+          "pct": 70
+        },
+        {
+          "label": "25 同族群轉強 1 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 1.7%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "4961",
+      "name": "天鈺",
+      "sector": "24",
+      "price": 189.0,
+      "changePct": -3.57,
+      "avgVol5d": 1102,
+      "pe": 17.58,
+      "pb": 1.28,
+      "yieldPct": 4.08,
+      "shortRatio": 0.55,
+      "revYoY": 71.31,
+      "instDays": 4,
+      "instNetLots": 252,
+      "trustLots": -50,
+      "ma5": 188.6,
+      "ma10": 183.95,
+      "ma20": 182.58,
+      "entryZone": "183.5 - 188.1",
+      "stopLoss": 177.1,
+      "takeProfit": 211.7,
+      "isRedCandle": false,
+      "shortScore": 68,
+      "longScore": 100,
+      "tag": "SHORT",
+      "breakdown": [
+        {
+          "label": "法人連買 4 日（買賣超 +252 張）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "收盤 189.0 vs 月線 182.58（漲跌 -3.57%）",
+          "pts": "+15",
+          "max": 25,
+          "pct": 60
+        },
+        {
+          "label": "最新月營收年增率 +71.3%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "24 同族群轉強 0 檔",
+          "pts": "+3",
+          "max": 15,
+          "pct": 20
+        },
+        {
+          "label": "券資比 0.6%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "9939",
+      "name": "宏全",
+      "sector": "20",
+      "price": 136.5,
+      "changePct": 0.37,
+      "avgVol5d": 2496,
+      "pe": 12.04,
+      "pb": 1.9,
+      "yieldPct": 4.54,
+      "shortRatio": 2.42,
+      "revYoY": 24.01,
+      "instDays": 6,
+      "instNetLots": 537,
+      "trustLots": 165,
+      "ma5": 132.9,
+      "ma10": 128.3,
+      "ma20": 126.27,
+      "entryZone": "126.9 - 135.8",
+      "stopLoss": 122.5,
+      "takeProfit": 152.9,
+      "isRedCandle": true,
+      "shortScore": 68,
+      "longScore": 100,
+      "tag": "SHORT",
+      "breakdown": [
+        {
+          "label": "法人連買 6 日（買賣超 +537 張）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "收盤 136.5 vs 月線 126.27（漲跌 +0.37%）",
+          "pts": "+15",
+          "max": 25,
+          "pct": 60
+        },
+        {
+          "label": "最新月營收年增率 +24.0%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "20 同族群轉強 0 檔",
+          "pts": "+3",
+          "max": 15,
+          "pct": 20
+        },
+        {
+          "label": "券資比 2.4%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "3023",
+      "name": "信邦",
+      "sector": "28",
+      "price": 315.0,
+      "changePct": 3.96,
+      "avgVol5d": 2581,
+      "pe": 22.32,
+      "pb": 4.26,
+      "yieldPct": 3.17,
+      "shortRatio": 2.24,
+      "revYoY": 35.34,
+      "instDays": 5,
+      "instNetLots": 1019,
+      "trustLots": 743,
+      "ma5": 293.7,
+      "ma10": 290.45,
+      "ma20": 288.23,
+      "entryZone": "289.7 - 313.4",
+      "stopLoss": 279.6,
+      "takeProfit": 352.8,
+      "isRedCandle": true,
+      "shortScore": 84,
+      "longScore": 83,
+      "tag": "BOTH",
+      "breakdown": [
+        {
+          "label": "法人連買 5 日（買賣超 +1,019 張）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "收盤 315.0 vs 月線 288.23（漲跌 +3.96%）",
           "pts": "+25",
           "max": 25,
           "pct": 100
@@ -1600,10 +1168,246 @@
           "pct": 100
         },
         {
-          "label": "28 同族群轉強 9 檔",
+          "label": "28 同族群轉強 1 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 2.2%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "6214",
+      "name": "精誠",
+      "sector": "30",
+      "price": 235.0,
+      "changePct": 9.81,
+      "avgVol5d": 3220,
+      "pe": 23.81,
+      "pb": 3.41,
+      "yieldPct": 2.55,
+      "shortRatio": 4.3,
+      "revYoY": 35.91,
+      "instDays": 0,
+      "instNetLots": -330,
+      "trustLots": 471,
+      "ma5": 208.6,
+      "ma10": 195.7,
+      "ma20": 194.04,
+      "entryZone": "195.0 - 233.8",
+      "stopLoss": 188.2,
+      "takeProfit": 263.2,
+      "isRedCandle": true,
+      "shortScore": 84,
+      "longScore": 83,
+      "tag": "BOTH",
+      "breakdown": [
+        {
+          "label": "法人連買 0 日（買賣超 -330 張）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "收盤 235.0 vs 月線 194.04（漲跌 +9.81%）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "最新月營收年增率 +35.9%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "30 同族群轉強 1 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 4.3%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "4746",
+      "name": "台耀",
+      "sector": "22",
+      "price": 46.2,
+      "changePct": 2.33,
+      "avgVol5d": 630,
+      "pe": 13.96,
+      "pb": 0.72,
+      "yieldPct": 6.49,
+      "shortRatio": 0.0,
+      "revYoY": 33.24,
+      "instDays": 0,
+      "instNetLots": -5,
+      "trustLots": 0,
+      "ma5": 43.47,
+      "ma10": 43.47,
+      "ma20": 43.47,
+      "entryZone": "43.7 - 46.0",
+      "stopLoss": 42.2,
+      "takeProfit": 51.7,
+      "isRedCandle": true,
+      "shortScore": 65,
+      "longScore": 100,
+      "tag": "SHORT",
+      "breakdown": [
+        {
+          "label": "法人連買 0 日（買賣超 -5 張）",
+          "pts": "+0",
+          "max": 25,
+          "pct": 0
+        },
+        {
+          "label": "收盤 46.2 vs 月線 43.47（漲跌 +2.33%）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "最新月營收年增率 +33.2%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "22 同族群轉強 6 檔",
           "pts": "+15",
           "max": 15,
           "pct": 100
+        },
+        {
+          "label": "券資比 0.0%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "2324",
+      "name": "仁寶",
+      "sector": "25",
+      "price": 25.95,
+      "changePct": 0.58,
+      "avgVol5d": 27945,
+      "pe": 12.42,
+      "pb": 0.81,
+      "yieldPct": 4.24,
+      "shortRatio": 1.06,
+      "revYoY": 21.41,
+      "instDays": 1,
+      "instNetLots": 4230,
+      "trustLots": -2278,
+      "ma5": 25.51,
+      "ma10": 24.86,
+      "ma20": 25.13,
+      "entryZone": "25.3 - 25.8",
+      "stopLoss": 24.4,
+      "takeProfit": 29.1,
+      "isRedCandle": true,
+      "shortScore": 64,
+      "longScore": 100,
+      "tag": "LONG",
+      "breakdown": [
+        {
+          "label": "法人連買 1 日（買賣超 +4,230 張）",
+          "pts": "+15",
+          "max": 25,
+          "pct": 60
+        },
+        {
+          "label": "收盤 25.95 vs 月線 25.13（漲跌 +0.58%）",
+          "pts": "+15",
+          "max": 25,
+          "pct": 60
+        },
+        {
+          "label": "最新月營收年增率 +21.4%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "25 同族群轉強 1 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 1.1%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "2357",
+      "name": "華碩",
+      "sector": "25",
+      "price": 781.0,
+      "changePct": -1.14,
+      "avgVol5d": 3388,
+      "pe": 9.37,
+      "pb": 1.65,
+      "yieldPct": 5.38,
+      "shortRatio": 1.44,
+      "revYoY": 43.63,
+      "instDays": 1,
+      "instNetLots": 255,
+      "trustLots": -8,
+      "ma5": 778.0,
+      "ma10": 760.0,
+      "ma20": 766.6,
+      "entryZone": "770.4 - 777.1",
+      "stopLoss": 743.6,
+      "takeProfit": 874.7,
+      "isRedCandle": false,
+      "shortScore": 64,
+      "longScore": 100,
+      "tag": "LONG",
+      "breakdown": [
+        {
+          "label": "法人連買 1 日（買賣超 +255 張）",
+          "pts": "+15",
+          "max": 25,
+          "pct": 60
+        },
+        {
+          "label": "收盤 781.0 vs 月線 766.6（漲跌 -1.14%）",
+          "pts": "+15",
+          "max": 25,
+          "pct": 60
+        },
+        {
+          "label": "最新月營收年增率 +43.6%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "25 同族群轉強 1 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
         },
         {
           "label": "券資比 1.4%（籌碼安定度）",
@@ -1615,51 +1419,169 @@
       "news": []
     },
     {
-      "code": "1477",
-      "name": "聚陽",
-      "sector": "04",
-      "price": 298.0,
-      "changePct": 2.05,
-      "avgVol5d": 2524,
-      "pe": 19.67,
-      "pb": 5.53,
-      "yieldPct": 5.03,
-      "shortRatio": 1.54,
-      "revYoY": 15.82,
-      "instDays": 1,
-      "instNetLots": 252,
-      "trustLots": 535,
-      "ma5": 292.7,
-      "ma10": 280.7,
-      "ma20": 275.04,
-      "entryZone": "276.4 - 296.5",
-      "stopLoss": 266.8,
-      "takeProfit": 333.8,
-      "isRedCandle": true,
-      "shortScore": 78,
-      "longScore": 93,
+      "code": "2376",
+      "name": "技嘉",
+      "sector": "25",
+      "price": 236.5,
+      "changePct": -3.86,
+      "avgVol5d": 15299,
+      "pe": 6.77,
+      "pb": 2.15,
+      "yieldPct": 5.07,
+      "shortRatio": 6.0,
+      "revYoY": 104.86,
+      "instDays": 0,
+      "instNetLots": -88,
+      "trustLots": 2825,
+      "ma5": 239.5,
+      "ma10": 229.2,
+      "ma20": 237.1,
+      "entryZone": "238.3 - 238.3",
+      "stopLoss": 230.0,
+      "takeProfit": 264.9,
+      "isRedCandle": false,
+      "shortScore": 64,
+      "longScore": 100,
+      "tag": "LONG",
+      "breakdown": [
+        {
+          "label": "法人連買 0 日（買賣超 -88 張）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "收盤 236.5 vs 月線 237.1（漲跌 -3.86%）",
+          "pts": "+5",
+          "max": 25,
+          "pct": 20
+        },
+        {
+          "label": "最新月營收年增率 +104.9%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "25 同族群轉強 1 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 6.0%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "2520",
+      "name": "冠德",
+      "sector": "14",
+      "price": 30.1,
+      "changePct": -1.79,
+      "avgVol5d": 1654,
+      "pe": 8.72,
+      "pb": 0.73,
+      "yieldPct": 5.38,
+      "shortRatio": 0.22,
+      "revYoY": 28.09,
+      "instDays": 3,
+      "instNetLots": 407,
+      "trustLots": 0,
+      "ma5": 30.45,
+      "ma10": 30.37,
+      "ma20": 30.37,
+      "entryZone": "30.5 - 30.5",
+      "stopLoss": 29.5,
+      "takeProfit": 33.7,
+      "isRedCandle": false,
+      "shortScore": 64,
+      "longScore": 100,
+      "tag": "LONG",
+      "breakdown": [
+        {
+          "label": "法人連買 3 日（買賣超 +407 張）",
+          "pts": "+25",
+          "max": 25,
+          "pct": 100
+        },
+        {
+          "label": "收盤 30.1 vs 月線 30.37（漲跌 -1.79%）",
+          "pts": "+5",
+          "max": 25,
+          "pct": 20
+        },
+        {
+          "label": "最新月營收年增率 +28.1%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "14 同族群轉強 1 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 0.2%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "3022",
+      "name": "威強電",
+      "sector": "25",
+      "price": 91.9,
+      "changePct": -3.67,
+      "avgVol5d": 5618,
+      "pe": 11.72,
+      "pb": 1.36,
+      "yieldPct": 3.81,
+      "shortRatio": 1.52,
+      "revYoY": 98.64,
+      "instDays": 6,
+      "instNetLots": 967,
+      "trustLots": 0,
+      "ma5": 92.62,
+      "ma10": 85.58,
+      "ma20": 82.47,
+      "entryZone": "82.9 - 91.4",
+      "stopLoss": 80.0,
+      "takeProfit": 102.9,
+      "isRedCandle": false,
+      "shortScore": 74,
+      "longScore": 90,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 1 日（買賣超 +252 張）",
+          "label": "法人連買 6 日（買賣超 +967 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 298.0 vs 月線 275.04（漲跌 +2.05%）",
-          "pts": "+25",
+          "label": "收盤 91.9 vs 月線 82.47（漲跌 -3.67%）",
+          "pts": "+15",
           "max": 25,
-          "pct": 100
+          "pct": 60
         },
         {
-          "label": "最新月營收年增率 +15.8%",
-          "pts": "+14",
+          "label": "最新月營收年增率 +98.6%",
+          "pts": "+20",
           "max": 20,
-          "pct": 70
+          "pct": 100
         },
         {
-          "label": "04 同族群轉強 2 檔",
+          "label": "25 同族群轉強 1 檔",
           "pts": "+9",
           "max": 15,
           "pct": 60
@@ -1674,116 +1596,175 @@
       "news": []
     },
     {
-      "code": "2316",
-      "name": "楠梓電",
-      "sector": "28",
-      "price": 146.0,
-      "changePct": 9.77,
-      "avgVol5d": 5433,
-      "pe": 9.25,
-      "pb": 1.68,
-      "yieldPct": 1.37,
-      "shortRatio": 40.61,
-      "revYoY": 50.81,
+      "code": "3673",
+      "name": "TPK-KY",
+      "sector": "26",
+      "price": 53.9,
+      "changePct": -2.88,
+      "avgVol5d": 3602,
+      "pe": 12.77,
+      "pb": 0.54,
+      "yieldPct": 3.34,
+      "shortRatio": 0.21,
+      "revYoY": 47.07,
       "instDays": 3,
-      "instNetLots": 3417,
-      "trustLots": 3558,
-      "ma5": 129.5,
-      "ma10": 127.35,
-      "ma20": 127.11,
-      "entryZone": "127.7 - 145.3",
-      "stopLoss": 123.3,
-      "takeProfit": 163.5,
-      "isRedCandle": true,
-      "shortScore": 95,
-      "longScore": 75,
+      "instNetLots": 252,
+      "trustLots": 0,
+      "ma5": 53.48,
+      "ma10": 51.8,
+      "ma20": 51.63,
+      "entryZone": "51.9 - 53.6",
+      "stopLoss": 50.1,
+      "takeProfit": 60.4,
+      "isRedCandle": false,
+      "shortScore": 74,
+      "longScore": 90,
       "tag": "BOTH",
       "breakdown": [
         {
-          "label": "法人連買 3 日（買賣超 +3,417 張）",
+          "label": "法人連買 3 日（買賣超 +252 張）",
           "pts": "+25",
           "max": 25,
           "pct": 100
         },
         {
-          "label": "收盤 146.0 vs 月線 127.11（漲跌 +9.77%）",
-          "pts": "+25",
+          "label": "收盤 53.9 vs 月線 51.63（漲跌 -2.88%）",
+          "pts": "+15",
           "max": 25,
-          "pct": 100
+          "pct": 60
         },
         {
-          "label": "最新月營收年增率 +50.8%",
+          "label": "最新月營收年增率 +47.1%",
           "pts": "+20",
           "max": 20,
           "pct": 100
         },
         {
-          "label": "28 同族群轉強 9 檔",
-          "pts": "+15",
+          "label": "26 同族群轉強 1 檔",
+          "pts": "+9",
           "max": 15,
-          "pct": 100
+          "pct": 60
         },
         {
-          "label": "券資比 40.6%（籌碼安定度）",
-          "pts": "+10",
+          "label": "券資比 0.2%（籌碼安定度）",
+          "pts": "+5",
           "max": 15,
-          "pct": 66
+          "pct": 33
         }
       ],
       "news": []
     },
     {
-      "code": "2520",
-      "name": "冠德",
-      "sector": "14",
-      "price": 30.65,
-      "changePct": -2.08,
-      "avgVol5d": 1513,
-      "pe": 8.88,
-      "pb": 0.74,
-      "yieldPct": 5.29,
-      "shortRatio": 0.22,
-      "revYoY": 28.09,
-      "instDays": 2,
-      "instNetLots": 173,
+      "code": "6206",
+      "name": "飛捷",
+      "sector": "25",
+      "price": 124.5,
+      "changePct": -0.8,
+      "avgVol5d": 2113,
+      "pe": 12.19,
+      "pb": 3.16,
+      "yieldPct": 4.42,
+      "shortRatio": 0.13,
+      "revYoY": 20.05,
+      "instDays": 1,
+      "instNetLots": 37,
       "trustLots": 0,
-      "ma5": 30.28,
-      "ma10": 30.4,
-      "ma20": 30.4,
-      "entryZone": "30.6 - 30.6",
-      "stopLoss": 29.5,
-      "takeProfit": 34.3,
+      "ma5": 125.1,
+      "ma10": 117.78,
+      "ma20": 117.78,
+      "entryZone": "118.4 - 123.9",
+      "stopLoss": 114.2,
+      "takeProfit": 139.4,
       "isRedCandle": false,
-      "shortScore": 70,
+      "shortScore": 64,
       "longScore": 100,
-      "tag": "BOTH",
+      "tag": "LONG",
       "breakdown": [
         {
-          "label": "法人連買 2 日（買賣超 +173 張）",
+          "label": "法人連買 1 日（買賣超 +37 張）",
           "pts": "+15",
           "max": 25,
           "pct": 60
         },
         {
-          "label": "收盤 30.65 vs 月線 30.4（漲跌 -2.08%）",
+          "label": "收盤 124.5 vs 月線 117.78（漲跌 -0.80%）",
           "pts": "+15",
           "max": 25,
           "pct": 60
         },
         {
-          "label": "最新月營收年增率 +28.1%",
+          "label": "最新月營收年增率 +20.1%",
           "pts": "+20",
           "max": 20,
           "pct": 100
         },
         {
-          "label": "14 同族群轉強 3 檔",
-          "pts": "+15",
+          "label": "25 同族群轉強 1 檔",
+          "pts": "+9",
           "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 0.1%（籌碼安定度）",
+          "pts": "+5",
+          "max": 15,
+          "pct": 33
+        }
+      ],
+      "news": []
+    },
+    {
+      "code": "8926",
+      "name": "台汽電",
+      "sector": "23",
+      "price": 56.3,
+      "changePct": 0.54,
+      "avgVol5d": 13464,
+      "pe": 14.29,
+      "pb": 2.31,
+      "yieldPct": 3.77,
+      "shortRatio": 4.98,
+      "revYoY": 695.41,
+      "instDays": 10,
+      "instNetLots": 1448,
+      "trustLots": 3269,
+      "ma5": 55.36,
+      "ma10": 52.06,
+      "ma20": 50.51,
+      "entryZone": "50.8 - 56.0",
+      "stopLoss": 49.0,
+      "takeProfit": 63.1,
+      "isRedCandle": true,
+      "shortScore": 74,
+      "longScore": 90,
+      "tag": "BOTH",
+      "breakdown": [
+        {
+          "label": "法人連買 10 日（買賣超 +1,448 張）",
+          "pts": "+25",
+          "max": 25,
           "pct": 100
         },
         {
-          "label": "券資比 0.2%（籌碼安定度）",
+          "label": "收盤 56.3 vs 月線 50.51（漲跌 +0.54%）",
+          "pts": "+15",
+          "max": 25,
+          "pct": 60
+        },
+        {
+          "label": "最新月營收年增率 +695.4%",
+          "pts": "+20",
+          "max": 20,
+          "pct": 100
+        },
+        {
+          "label": "23 同族群轉強 1 檔",
+          "pts": "+9",
+          "max": 15,
+          "pct": 60
+        },
+        {
+          "label": "券資比 5.0%（籌碼安定度）",
           "pts": "+5",
           "max": 15,
           "pct": 33
